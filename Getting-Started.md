@@ -26,8 +26,10 @@ Here's where pyrastitcher differs from just a naïve wrapper: It remembers your 
 pst.align()
 ```
 
-And so is this, which is more explicit:
+And so is this, which is more explicit, but functions *exactly* the same:
 
 ```python
 pst.align(xml=import_xml)
 ```
+
+> **Note:** The alignment step is very CPU-intensive and will probably pin your CPUs and RAM for a while.
