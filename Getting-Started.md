@@ -33,3 +33,20 @@ align_xml = pst.align(xml=import_xml)
 ```
 
 > **Note:** The alignment step is very CPU-intensive and will probably pin your CPUs and RAM for a while.
+
+## ...and the rest...
+```python
+pst.project()
+pst.threshold(0.7)
+pst.place()
+```
+
+## Merge!
+
+Note that this last step is generally pretty time-consuming as well, so you should plan to get your coffee... *now*.
+
+```python
+pst.merge(volout='.') # output to the current directory
+```
+
+> Note that neither Python nor TeraStitcher have permission to make nested directories, so the folder that you specify in `volout` must already exist.
