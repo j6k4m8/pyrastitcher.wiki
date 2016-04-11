@@ -23,13 +23,13 @@ import_xml = pst.import_folders('./mouse.cerebellum.300511.sub3/tomo300511_subv3
 Here's where pyrastitcher differs from just a naïve wrapper: It remembers your last command, and if the next function you run requires an XML input, it will automatically "remember" the last output, and use that as input. That is, this is a valid next step:
 
 ```python
-pst.align()
+align_xml = pst.align()
 ```
 
 And so is this, which is more explicit, but functions *exactly* the same:
 
 ```python
-pst.align(xml=import_xml)
+align_xml = pst.align(xml=import_xml)
 ```
 
 > **Note:** The alignment step is very CPU-intensive and will probably pin your CPUs and RAM for a while.
